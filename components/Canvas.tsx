@@ -62,12 +62,12 @@ export const Canvas = forwardRef<HTMLDivElement, CanvasProps>(({
              <>
                {/* Left Side: Arabic Brand */}
                <div className="brand-name brand-name-ar">
-                  <span style={{ color: theme.textColor }}>المستثمر</span>
+                  <span style={{ color: theme.textColor }}>التاجر ديجيتال</span>
                </div>
 
                {/* Right Side: English Brand */}
                <div className="brand-name brand-name-en">
-                 <span style={{ color: theme.textColor }}>AL-INVESTOR</span>
+                 <span style={{ color: theme.textColor }}>AL-TAJER DIGITAL</span>
                </div>
              </>
            )}
@@ -124,7 +124,7 @@ export const Canvas = forwardRef<HTMLDivElement, CanvasProps>(({
                 </h2>
                 <p 
                     className="slide-description"
-                    style={{ color: theme.textColor }}
+                    style={{ color: theme.secondaryColor || theme.textColor }}
                 >
                     {slide.description}
                 </p>

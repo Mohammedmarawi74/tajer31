@@ -21,15 +21,15 @@ import { AppState, PRESET_THEMES, Slide, AVAILABLE_ICONS, PRESET_LOGOS } from '.
 const INITIAL_SLIDES: Slide[] = [
   {
     id: '1',
-    title: 'حلول استثمارية ذكية',
-    description: 'نقدم لك أفضل الفرص الاستثمارية في السوق العقاري والتقني لضمان نمو أموالك بأمان.',
+    title: 'حلول رقمية ذكية',
+    description: 'نقدم لك أفضل الحلول التقنية في السوق لضمان نمو أعمالك بأمان وسرعة.',
     imageUrl: 'https://picsum.photos/800/600?random=1',
     iconName: 'TrendingUp',
   },
   {
     id: '2',
-    title: 'تحليل مالي دقيق',
-    description: 'تقارير دورية ومفصلة حول أداء محفظتك الاستثمارية مع توصيات خبراء السوق.',
+    title: 'تحليل دقيق للبيانات',
+    description: 'تقارير دورية ومفصلة حول أداء منصتك مع توصيات خبراء التقنية.',
     imageUrl: 'https://picsum.photos/800/600?random=2',
     iconName: 'ChartBar',
   },
@@ -156,14 +156,14 @@ export default function App() {
     <div className="flex flex-col h-screen overflow-hidden bg-gray-50 text-slate-800">
       
       {/* Header */}
-      <header className="h-16 bg-white border-b border-gray-200 flex items-center justify-between px-6 shadow-sm z-50">
+      <header className="h-16 bg-white border-b border-gray-100 flex items-center justify-between px-6 shadow-[0_2px_10px_rgba(0,0,0,0.03)] z-50">
         <div className="flex items-center gap-3">
-          <div className="w-10 h-10 bg-indigo-600 rounded-lg flex items-center justify-center text-white">
-             <IconDisplay name="Radar" className="w-6 h-6" />
+          <div className="w-10 h-10 bg-blue-600 rounded-[24px] flex items-center justify-center text-white shadow-sm">
+             <IconDisplay name="Zap" className="w-5 h-5" />
           </div>
           <div>
-            <h1 className="font-bold text-xl text-gray-900">رادار المستثمر</h1>
-            <p className="text-xs text-gray-500">منصة بناء الكاروسيل الاحترافي</p>
+            <h1 className="font-bold text-xl text-slate-900 tracking-tight">التاجر ديجيتال</h1>
+            <p className="text-xs text-slate-500 font-medium">منصة بناء الكاروسيل الاحترافي</p>
           </div>
         </div>
 
@@ -171,7 +171,7 @@ export default function App() {
            <button 
              onClick={handleDownload}
              disabled={isExporting}
-             className="flex items-center gap-2 bg-indigo-600 hover:bg-indigo-700 text-white px-6 py-2 rounded-full font-medium transition-all shadow-md hover:shadow-lg disabled:opacity-50"
+             className="flex items-center gap-2 bg-blue-600 hover:bg-blue-700 text-white px-8 py-2.5 rounded-full font-bold transition-all shadow-[0_8px_20px_rgba(37,99,235,0.25)] hover:shadow-[0_12px_25px_rgba(37,99,235,0.35)] hover:-translate-y-0.5 disabled:opacity-50 disabled:transform-none"
            >
              {isExporting ? (
                <span>جاري المعالجة...</span>
@@ -219,23 +219,23 @@ export default function App() {
             {activeTab === 'content' && (
               <div className="space-y-6 animate-fadeIn">
                 <div className="space-y-2">
-                  <label className="text-sm font-semibold text-gray-700 block">عنوان الشريحة</label>
+                  <label className="text-sm font-semibold text-slate-700 block">عنوان الشريحة</label>
                   <input 
                     type="text" 
                     value={activeSlide.title}
                     onChange={(e) => handleUpdateSlide('title', e.target.value)}
-                    className="w-full px-4 py-3 bg-gray-50 border border-gray-200 rounded-lg focus:ring-2 focus:ring-indigo-500 focus:border-indigo-500 transition-all outline-none text-right"
+                    className="w-full px-5 py-3 bg-slate-50 border border-slate-200 rounded-[20px] focus:ring-4 focus:ring-blue-500/20 focus:border-blue-500 transition-all outline-none text-right shadow-inner"
                     placeholder="اكتب العنوان الرئيسي"
                   />
                 </div>
 
                 <div className="space-y-2">
-                  <label className="text-sm font-semibold text-gray-700 block">الوصف</label>
+                  <label className="text-sm font-semibold text-slate-700 block">الوصف</label>
                   <textarea 
                     value={activeSlide.description}
                     onChange={(e) => handleUpdateSlide('description', e.target.value)}
                     rows={4}
-                    className="w-full px-4 py-3 bg-gray-50 border border-gray-200 rounded-lg focus:ring-2 focus:ring-indigo-500 focus:border-indigo-500 transition-all outline-none text-right resize-none"
+                    className="w-full px-5 py-3 bg-slate-50 border border-slate-200 rounded-[20px] focus:ring-4 focus:ring-blue-500/20 focus:border-blue-500 transition-all outline-none text-right resize-none shadow-inner"
                     placeholder="اكتب تفاصيل الخدمة أو المنتج..."
                   />
                 </div>
